@@ -1,0 +1,2 @@
+# accounting_management_system
+本项目实现了一个个人记账管理系统
